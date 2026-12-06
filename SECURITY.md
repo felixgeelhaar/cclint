@@ -112,7 +112,7 @@ We believe in recognizing security researchers who help improve our security:
 ## 📚 Additional Resources
 
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
-- [Node.js Security Best Practices](https://nodejs.org/en/docs/guides/security/)
+- [Node.js Security Best Practices](https://nodejs.org/en/learn/getting-started/security-best-practices/)
 - [npm Security Best Practices](https://docs.npmjs.com/security)
 
 ---
